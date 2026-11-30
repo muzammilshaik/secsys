@@ -42,8 +42,8 @@ social:
     #- https://github.com/username # change to your github homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
-    - https://github.com/s3csys
-    - https://www.linkedin.com/in/shaikmuzammil55/
+    #- https://github.com/s3csys
+    #- https://www.linkedin.com/in/shaikmuzammil55/
 
 # Site Verification Settings
 webmaster_verifications:

@@ -36,15 +36,15 @@
 # Icons: https://fontawesome.com/icons
 # Supported types in theme: github, twitter, email, linkedin, rss, stack-overflow, mastodon, etc.
 
-# GitHub Profile
-- type: github
-  icon: "fab fa-github"
-  url: "https://github.com/s3csys"
+# # GitHub Profile
+# - type: github
+#   icon: "fab fa-github"
+#   url: "https://github.com/s3csys"
 
-# LinkedIn Profile
-- type: linkedin
-  icon: "fab fa-linkedin"
-  url: "https://www.linkedin.com/in/shaikmuzammil55/"
+# # LinkedIn Profile
+# - type: linkedin
+#   icon: "fab fa-linkedin"
+#   url: "https://www.linkedin.com/in/shaikmuzammil55/"
 
 # Email Contact
 - type: email
